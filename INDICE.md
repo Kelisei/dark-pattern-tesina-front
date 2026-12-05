@@ -6,8 +6,9 @@
 
 ## Contenido del repo
 
-- Extensión y sitios de prueba
-- `sitios-prueba/`
+- [Extensión](Extension/)
+- [Sitios de prueba](sitios-prueba/)
+- [Misdirection test](misdirection-test/)
 
 ## Correlativas
 
